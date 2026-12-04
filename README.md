@@ -1,5 +1,7 @@
 # Otomasi BKU TK ABA 02
 
+Copyright © 2026 **johnbintang69**. All rights reserved.
+
 Pipeline otomatis pengisi **Bookkeeper (BUKU)** dari data **PDF ARKAS** (rekening, transaksi, REALISASI RPD). Semua data murni dari export PDF ARKAS asli — tidak ada salin data referensi manual.
 
 ---
