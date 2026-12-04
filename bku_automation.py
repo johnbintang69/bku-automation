@@ -20,7 +20,7 @@ Cara pakai:
 =============================================================
 """
 import json, os, sys, re
-from datetime import datetime
+from datetime import datetime, timedelta
 from copy import copy
 import openpyxl
 
@@ -56,7 +56,11 @@ def parse_rupiah(s):
 
 
 def parse_tanggal(s):
-    """datetime / 'DD-MM-YYYY' / 'DD/MM/YYYY' / 'YYYY-MM-DD' -> datetime"""
+    """datetime / 'DD-MM-YYYY' / 'DD/MM/YYYY' / 'YYYY-MM-DD' -> datetime.
+
+    Tanggal tidak valid (mis. 31/09/2026, September cuma 30 hari) otomatis
+    dikoreksi ke hari terakhir bulan itu + peringatan, supaya transaksi tidak hilang.
+    """
     if isinstance(s, datetime):
         return s
     t = str(s).strip()
@@ -67,7 +71,27 @@ def parse_tanggal(s):
             return datetime.strptime(t, fmt)
         except ValueError:
             continue
-    raise ValueError(f"Format tanggal tidak dikenal: {s!r} (pakai DD-MM-YYYY)")
+
+    # Gagal total -> coba parse manual D/M/Y lalu clamp ke hari terakhir bulan
+    m = re.match(r"^(\d{1,2})[/-](\d{1,2})[/-](\d{4})$", t)
+    if m:
+        d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        try:
+            # hari terakhir bulan itu
+            if mo == 12:
+                last = datetime(y + 1, 1, 1)
+            else:
+                last = datetime(y, mo + 1, 1)
+            last_day = (last - timedelta(days=1)).day
+            fixed = datetime(y, mo, min(d, last_day))
+            print(f"[!] Tanggal '{t}' tidak valid -> dikoreksi jadi "
+                  f"{fixed:%d/%m/%Y} (bulan hanya punya {last_day} hari)")
+            return fixed
+        except ValueError:
+            pass
+
+    # Tanggal tidak dikenal sama sekali -> None (baris di-skip)
+    return None
 
 
 def norm_keg(k):
@@ -106,7 +130,7 @@ def tentukan_kode(uraian):
 
     if u in _kb_exact:
         e = _kb_exact[u]
-        return norm_keg(e["keg"]), e["rek"], "exact"
+        return norm_keg(e.get("kode_kegiatan", "")), e.get("kode_rekening", ""), "exact"
 
     best = None
     for kata_kunci, keg, rek in _kb_kw:
@@ -257,7 +281,16 @@ def main():
     kapasitas = sum_row - DATA_START_ROW
     print(f"Template   : baris JUMLAH = {sum_row}, kapasitas {kapasitas} baris")
 
-    # --- 2. Kalau transaksi lebih banyak, geser blok penutup ---
+    # --- 2. Buang baris tanggal tidak valid (mis. 31/09/2026) sebelum hitung kapasitas ---
+    valid_txns = []
+    for t in txns:
+        if parse_tanggal(t.get("tanggal")) is None:
+            print(f"[!] SKIP (tanggal tidak valid '{t.get('tanggal')}'): {t.get('uraian')}")
+        else:
+            valid_txns.append(t)
+    txns = valid_txns
+
+    # --- 2b. Kalau transaksi lebih banyak, geser blok penutup ---
     n = len(txns)
     if n > kapasitas:
         kurang = n - kapasitas
@@ -277,9 +310,13 @@ def main():
     print(f"\n{'NO':>3}  {'TANGGAL':10}  {'URAIAN':40} {'PENGELUARAN':>12}  {'KEG':9} {'REKENING':21} SUMBER")
     print("-" * 132)
 
+    r = DATA_START_ROW
     for i, t in enumerate(txns):
-        r = DATA_START_ROW + i
         tgl = parse_tanggal(t["tanggal"])
+        if tgl is None:
+            print(f"[!] SKIP: Tanggal tidak valid '{t['tanggal']}' di uraian '{t['uraian']}'")
+            continue
+        
         masuk = parse_rupiah(t["penerimaan"])
         keluar = parse_rupiah(t["pengeluaran"])
 
