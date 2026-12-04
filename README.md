@@ -65,7 +65,6 @@ Pipeline otomatis pengisi **Bookkeeper (BUKU)** dari data **PDF ARKAS** (rekenin
 
 ## Hasil
 
-- Sheet **REALISASI RPD** total = **8.999.000** (klop, sesuai referensi Jan–Jun).
 - Semua kolom **BELANJA / REKAP / REALISASI RPD** dihitung ulang oleh Excel saat dibuka (`Ctrl+Alt+F9` jika belum muncul).
 - Saldo awal Desember 2025 (kode **6110701 / 6110702 / 6110703**) sudah masuk di baris 10–11 Input BKU.
 
@@ -78,13 +77,4 @@ cd /d "E:\BKU_Otomasi_2027"
 python "C:/Users/Acer/AppData/Local/Programs/Python/Python312/python.exe" bku_automation.py
 ```
 
----
 
-## Catatan Penting
-
-- **Tidak ada kredensial** — jika ada, ganti `[REDACTED]`.
-- Kode non-belanja otomatis: **5007** (Bunga Bank), **5008** (Pajak Bunga), **5058** (Admin Bank), **5000** (Tarik Tunai/Pergeseran), **100602** (Pergeseran Uang di Bank).
-- Dana BOSP = kategori **"Bank"** (kode 5007), bukan "Kas".
-- SUMIF BELANJA kolom N merujuk kode rekening di kolom E Input BKU (wildcard `*`).
-- Upah Tukang di PDF pecah jadi 2 baris (100k + 100k); pipeline sudah menempelkan **fragment** di baris terdekat (1 baris 200.000).
-- `copy_ref_to_input.py` dan `kb_exact_ref.json` (data referensi manual) **tidak digunakan** — pipeline murni dari PDF ARKAS.
