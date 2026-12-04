@@ -1,0 +1,387 @@
+{
+ "02.02.01.": {
+  "program": "Standar Isi",
+  "sub": "Pengembangan Perpustakaan dan/atau Layanan Pojok Baca",
+  "uraian": "Kegiatan Pemberdayaan Perpustakaan dan/atau Layanan Pojok Baca Terutama untuk Pengembangan Minat Baca Peserta Didik"
+ },
+ "02.03.01.": {
+  "program": "Standar Isi",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Penyusunan Kurikulum"
+ },
+ "03.01.01.": {
+  "program": "Standar Proses",
+  "sub": "Penerimaan Murid Baru",
+  "uraian": "Pelaksanaan Pendaftaran Murid Baru (PMB)"
+ },
+ "03.01.02.": {
+  "program": "Standar Proses",
+  "sub": "Penerimaan Murid Baru",
+  "uraian": "Pendataan Ulang bagi Peserta Didik Lama"
+ },
+ "03.01.03.": {
+  "program": "Standar Proses",
+  "sub": "Penerimaan Murid Baru",
+  "uraian": "Pelaksanaan Kegiatan Orientasi bagi Peserta Didik Baru dan Orangtua yang Bersifat Akademik dan Pengenalan Lingkungan"
+ },
+ "03.01.06.": {
+  "program": "Standar Proses",
+  "sub": "Penerimaan Murid Baru",
+  "uraian": "Pendataan atau Proses Identifikasi Murid Berkebutuhan Khusus"
+ },
+ "03.03.01.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Penyusunan Silabus / Tujuan Pembelajaran"
+ },
+ "03.03.10.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Pengembangan Program Pencegahan dan Penanganan Kekerasan di Satuan Pendidikan (termasuk Program Roots)"
+ },
+ "03.03.11.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Penerapan Program Pencegahan Perundungan"
+ },
+ "03.03.18.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Pengayaan TIK untuk Memfasilitasi Kegiatan Pembelajaran"
+ },
+ "03.03.19.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Pelaksanaan Lomba Lomba"
+ },
+ "03.03.20.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Pelaksanaan Program-Program Satuan Pendidikan Lainnya"
+ },
+ "03.03.22.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain ( APE )",
+  "uraian": "Penyelenggaraan Pembelajaran Aktif, Kreatif, Efektif, dan Nyaman"
+ },
+ "03.03.23.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Mengembangkan Media Pembelajaran Berbasis Teknologi Informasi dan Komunikasi"
+ },
+ "03.03.25.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Penguatan Pendidikan Karakter dan Penumbuhan Budi Pekerti"
+ },
+ "03.03.26.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Penyediaan Bahan Pendukung Pembelajaran"
+ },
+ "03.03.27.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Pengembangan Kegiatan Praliterasi"
+ },
+ "03.03.28.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Pembiayaan Diskusi Perkembangan Anak"
+ },
+ "03.03.29.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Pelaksanaan Pembelajaran Melalui Kunjungan Rumah Murid"
+ },
+ "03.05.01.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Administrasi Kegiatan Satuan Pendidikan",
+  "uraian": "Kegiatan Koordinasi dan Pelaporan untuk Mendukung Program Prioritas Pusat (Program Indonesia Pintar, BOSP, Sekolah Penggerak, dll.)"
+ },
+ "03.05.02.": {
+  "program": "Standar Proses",
+  "sub": "Pelaksanaan Administrasi Kegiatan Satuan Pendidikan",
+  "uraian": "Penyelenggaraan UKS, Penyediaan Alat Peralatan UKS dan Bahan/Obat-Obatan Penunjang Kesehatan Satuan Pendidikan"
+ },
+ "04.06.01.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Pelaksanaan Kegiatan Komunitas Belajar di Satuan Pendidikan"
+ },
+ "04.06.02.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Kegiatan Komunitas Belajar Antar Satuan Pendidikan (termasuk Gugus, KKG,MGMP, MGMPS, MGMPK, KKKS, atau MKKS)"
+ },
+ "04.06.04.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Pengembangan Diri Guru dan Tenaga Kependidikan Materi Lain Melalui PMM"
+ },
+ "04.06.05.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Peningkatan Kompetensi Guru"
+ },
+ "04.06.06.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Peningkatan Kompetensi Kepala Satuan Pendidikan"
+ },
+ "04.06.07.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Pembinaan dan Peningkatan Kompetensi Tenaga Pelaksana Satuan Pendidikan (Tenaga Ekstrakurikuler, TU, Laboratorium, Perustakaan, dan UKS)"
+ },
+ "04.06.11.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Peningkatan Kompetensi Guru untuk Keterlibatan Orangtua/Wali dan Masyarakat dalam Pembelajaran"
+ },
+ "04.06.14.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Peningkatan Kompetensi Guru untuk Memperkuat Literasi"
+ },
+ "04.06.22.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Peningkatan Kompetensi Guru untuk Memahami Konten Pembelajaran dan Cara Mengajarkannya"
+ },
+ "04.06.24.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Peningkatan Kompetensi Guru untuk Pengembangan Diri Melalui Kebiasaan Refleksi"
+ },
+ "04.06.47.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Pelatihan Pembelajaran Mendalam"
+ },
+ "04.06.48.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Pelatihan Pembelajaran Koding dan Kecerdasan Artifisial"
+ },
+ "04.06.49.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Pengembangan/Peningkatan Kompetensi Pendidik dan Tenaga Kependidikan yang Menangani Murid Berkebutuhan Khusus"
+ },
+ "04.06.50.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Pelatihan Implementasi Digitalisasi Pembelajaran"
+ },
+ "04.06.51.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Pengembangan Pendidik dan Tenaga Kependidikan terkait Kapasitas Perencanaan Pembelajaran"
+ },
+ "04.06.52.": {
+  "program": "Standar Tenaga Kependidikan",
+  "sub": "Pengembangan Profesi Pendidik dan Tenaga Kependidikan",
+  "uraian": "Pengembangan Inovasi terkait Konten Pembelajaran dan Metode Pembelajaran"
+ },
+ "05.02.03.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pengembangan Perpustakaan dan/atau Layanan Pojok Baca ( Buku )",
+  "uraian": "Pengadaan Buku Teks Utama/Pendamping Peserta Didik"
+ },
+ "05.02.05.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pengembangan Perpustakaan dan/atau Layanan Pojok Baca",
+  "uraian": "Pengadaan Buku Pengayaan dan Referensi"
+ },
+ "05.02.07.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pengembangan Perpustakaan dan/atau Layanan Pojok Baca",
+  "uraian": "Penyediaan Buku Nonteks"
+ },
+ "05.03.01.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain ",
+  "uraian": "Penyediaan dan/atau Perbaikan Alat Multimedia Pembelajaran"
+ },
+ "05.03.02.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain ( Laptop )",
+  "uraian": "Pengadaan Komputer Laptop, Notebook untuk Pembelajaran, Administrasi dan Perpustakaan"
+ },
+ "05.03.04.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pelaksanaan Kegiatan Pembelajaran dan Bermain",
+  "uraian": "Penyediaan Aplikasi atau Perangkat Lunak yang Digunakan dalam Proses Pembelajaran"
+ },
+ "05.05.01.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pelaksanaan Administrasi Kegiatan Satuan Pendidikan ( TV, CCTV )",
+  "uraian": "Penyediaan atau Pembuatan Media Pembelajaran selain APE"
+ },
+ "05.08.01.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pemeliharaan Sarana dan Prasarana ( pengecatan )",
+  "uraian": "Pemeliharaan Prasarana Lahan, Bangunan dan Ruang"
+ },
+ "05.08.04.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pemeliharaan Sarana dan Prasarana ( MEJA KURSI,PINTU,alat/perabot)",
+  "uraian": "Pengadaan Perlengkapan Satuan Pendidikan selain Alat Multimedia Pembelajaran"
+ },
+ "05.08.05.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pemeliharaan Sarana dan Prasarana",
+  "uraian": "Pemeliharaan Perlengkapan Satuan Pendidikan"
+ },
+ "05.08.06.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pemeliharaan Sarana dan Prasarana",
+  "uraian": "Penyediaan Prasarana Akses/Fasilitas bagi Peserta Didik Penyandang Disabilitas"
+ },
+ "05.08.09.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pemeliharaan Sarana dan Prasarana",
+  "uraian": "Pengadaan Perlengkapan Daya dan Jasa Satuan Pendidikan (Instalasi Air, Listrik, Telepon, Internet, termasuk Genset/Panel Surya)"
+ },
+ "05.08.10.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pemeliharaan Sarana dan Prasarana",
+  "uraian": "Pemeliharaan Perlengkapan Daya dan Jasa Satuan Pendidikan (Instalasi Air, Listrik, Internet, termasuk Genset/Panel Surya)"
+ },
+ "05.08.11.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pemeliharaan Sarana dan Prasarana",
+  "uraian": "Pengadaan Alat Permainan Edukatif (APE)"
+ },
+ "05.08.12.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pemeliharaan Sarana dan Prasarana",
+  "uraian": "Pemeliharaan/Perbaikan Alat Permainan Edukatif (APE)"
+ },
+ "05.08.13.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pemeliharaan Sarana dan Prasarana",
+  "uraian": "Penyediaan Sumber Air Bersih termasuk Pompa dan Instalasinya"
+ },
+ "05.08.14.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pemeliharaan Sarana dan Prasarana",
+  "uraian": "Pemeliharaan Taman dan Fasilitas Sekolah Lainnya"
+ },
+ "05.08.15.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pemeliharaan Sarana dan Prasarana",
+  "uraian": "Penyediaan dan/atau Pemeliharaan Sarana/Peralatan/Fasilitas/Aksesibilitas bagi Murid Berkebutuhan Khusus"
+ },
+ "05.08.16.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Pemeliharaan Sarana dan Prasarana",
+  "uraian": "Pemeliharaan dan/atau Perbaikan Komputer, Printer, Laptop, Proyektor, dan/atau Pendingin Ruangan"
+ },
+ "05.09.03.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Penyelenggaraan Kegiatan Kesehatan, Gizi, dan Kebersihan",
+  "uraian": "Penyediaan Alat-Alat Deteksi Dini Tumbuh Kembang"
+ },
+ "05.09.06.": {
+  "program": "Standar Sarana dan Prasarana",
+  "sub": "Penyelenggaraan Kegiatan Kesehatan, Gizi, dan Kebersihan",
+  "uraian": "Perangkat Praktik Pembelajaran Tiga Dimensi"
+ },
+ "06.05.01.": {
+  "program": "Standar Pengelolaan",
+  "sub": "Pelaksanaan Administrasi Kegiatan Satuan Pendidikan",
+  "uraian": "Penyusunan Perencanaan Program Satuan Pendidikan (Visi Misi Sekolah, RKJM, RKT, RKAS)"
+ },
+ "06.05.02.": {
+  "program": "Standar Pengelolaan",
+  "sub": "Pelaksanaan Administrasi Kegiatan Satuan Pendidikan",
+  "uraian": "Kegiatan Pertemuan Orang Tua/Wali (termasuk Parenting)"
+ },
+ "06.05.03.": {
+  "program": "Standar Pengelolaan",
+  "sub": "Pelaksanaan Administrasi Kegiatan Satuan Pendidikan",
+  "uraian": "Pendataan Dapodik"
+ },
+ "06.05.10.": {
+  "program": "Standar Pengelolaan",
+  "sub": "Pelaksanaan Administrasi Kegiatan Satuan Pendidikan",
+  "uraian": "Pembelian Bahan Habis Pakai (termasuk Suku Cadang Alat) untuk Kegiatan Rumah Tangga Satuan Pendidikan"
+ },
+ "06.05.16.": {
+  "program": "Standar Pengelolaan",
+  "sub": "Pelaksanaan Administrasi Kegiatan Satuan Pendidikan",
+  "uraian": "Pengelolaan dan Operasional Rutin Sekolah"
+ },
+ "06.07.01.": {
+  "program": "Standar Pengelolaan",
+  "sub": "Pembiayaan Langganan Daya dan Jasa",
+  "uraian": "Pembayaran Daya Listrik"
+ },
+ "06.07.02.": {
+  "program": "Standar Pengelolaan",
+  "sub": "Pembiayaan Langganan Daya dan Jasa",
+  "uraian": "Penambahan Daya Listrik"
+ },
+ "06.07.03.": {
+  "program": "Standar Pengelolaan",
+  "sub": "Pembiayaan Langganan Daya dan Jasa",
+  "uraian": "Pembayaran Langganan Air"
+ },
+ "06.07.04.": {
+  "program": "Standar Pengelolaan",
+  "sub": "Pembiayaan Langganan Daya dan Jasa",
+  "uraian": "Pembayaran Biaya Telepon"
+ },
+ "06.07.05.": {
+  "program": "Standar Pengelolaan",
+  "sub": "Pembiayaan Langganan Daya dan Jasa",
+  "uraian": "Pembayaran Jasa Internet"
+ },
+ "06.07.10.": {
+  "program": "Standar Pengelolaan",
+  "sub": "Pembiayaan Langganan Daya dan Jasa",
+  "uraian": "Sewa Genset"
+ },
+ "07.05.03.": {
+  "program": "Standar Pembiayaan",
+  "sub": "Pelaksanaan Administrasi Kegiatan Satuan Pendidikan",
+  "uraian": "Penyediaan Laporan Capaian Tingkat Perkembangan Anak"
+ },
+ "07.05.06.": {
+  "program": "Standar Pembiayaan",
+  "sub": "Pelaksanaan Administrasi Kegiatan Satuan Pendidikan",
+  "uraian": "Biaya Perjalanan Dinas dalam Rangka Menunjang Program Prioritas Nasional (PIP, BOS, dll)"
+ },
+ "07.05.07.": {
+  "program": "Standar Pembiayaan",
+  "sub": "Pelaksanaan Administrasi Kegiatan Satuan Pendidikan",
+  "uraian": "Pencetakan Ijazah"
+ },
+ "07.09.01.": {
+  "program": "Standar Pembiayaan",
+  "sub": "Penyelenggaraan Kegiatan Kesehatan, Gizi, dan Kebersihan",
+  "uraian": "Penyediaan Makanan Tambahan Anak"
+ },
+ "07.12.01.": {
+  "program": "Standar Pembiayaan",
+  "sub": "Pembayaran Honor",
+  "uraian": "Pembayaran Honor Guru/Pendidik"
+ },
+ "07.12.03.": {
+  "program": "Standar Pembiayaan",
+  "sub": "Pembayaran Honor",
+  "uraian": "Pembayaran Honor Tenaga Administrasi"
+ },
+ "08.04.02.": {
+  "program": "Standar Penilaian Pendidikan",
+  "sub": "Pelaksanaan Kegiatan Evaluasi/Asesmen Pembelajaran dan Bermain",
+  "uraian": "Pelaksanaan Refleksi Pembelajaran termasuk Survei Lingkungan Belajar"
+ },
+ "08.04.13.": {
+  "program": "Standar Penilaian Pendidikan",
+  "sub": "Pelaksanaan Kegiatan Evaluasi/Asesmen Pembelajaran dan Bermain",
+  "uraian": "Tes Kemampuan Akademik Peserta Didik"
+ }
+}

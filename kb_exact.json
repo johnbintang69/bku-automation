@@ -1,0 +1,362 @@
+{
+    "terima dana bosp tahap 1 2026": {
+        "kode_kegiatan": "",
+        "kode_rekening": "4.3.1.01.02.01",
+        "masuk": 9000000,
+        "keluar": 0
+    },
+    "bunga bank": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5007",
+        "masuk": 407,
+        "keluar": 0
+    },
+    "pajak bunga bank": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5008",
+        "masuk": 0,
+        "keluar": 407
+    },
+    "tarik tunai": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5000",
+        "masuk": 0,
+        "keluar": 2721000
+    },
+    "pergeseran uang di bank": {
+        "kode_kegiatan": "",
+        "kode_rekening": "100602",
+        "masuk": 2721000,
+        "keluar": 0
+    },
+    "kertas hvs": {
+        "kode_kegiatan": "06.05.10",
+        "kode_rekening": "5.1.02.01.01.0025",
+        "masuk": 0,
+        "keluar": 120000
+    },
+    "tissue-tissue 2 ply": {
+        "kode_kegiatan": "06.05.10",
+        "kode_rekening": "5.1.02.01.01.0036",
+        "masuk": 0,
+        "keluar": 150000
+    },
+    "air mineral galon": {
+        "kode_kegiatan": "06.05.10",
+        "kode_rekening": "5.1.02.01.01.0053",
+        "masuk": 0,
+        "keluar": 50000
+    },
+    "pembasmi nyamuk spray": {
+        "kode_kegiatan": "06.05.10",
+        "kode_rekening": "5.1.02.03.02.0120",
+        "masuk": 0,
+        "keluar": 59000
+    },
+    "pulsa listrik": {
+        "kode_kegiatan": "06.07.01",
+        "kode_rekening": "5.1.02.02.01.0061",
+        "masuk": 0,
+        "keluar": 53000
+    },
+    "tagihan air pdam": {
+        "kode_kegiatan": "06.07.03",
+        "kode_rekening": "5.1.02.02.01.0060",
+        "masuk": 0,
+        "keluar": 28000
+    },
+    "langganan internet/wifi": {
+        "kode_kegiatan": "06.07.05",
+        "kode_rekening": "5.1.02.02.01.0063",
+        "masuk": 0,
+        "keluar": 150000
+    },
+    "honor komsatun bulan januari": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "honor nurul awaliyah bulan januari": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "kerrtas lipat": {
+        "kode_kegiatan": "03.03.22",
+        "kode_rekening": "5.1.02.01.01.0025",
+        "masuk": 0,
+        "keluar": 200000
+    },
+    "kabel roll": {
+        "kode_kegiatan": "05.08.04",
+        "kode_rekening": "5.1.02.01.01.0031",
+        "masuk": 0,
+        "keluar": 320000
+    },
+    "keset lantai": {
+        "kode_kegiatan": "05.08.04",
+        "kode_rekening": "5.1.02.03.02.0120",
+        "masuk": 0,
+        "keluar": 60000
+    },
+    "buku tulis": {
+        "kode_kegiatan": "06.05.10",
+        "kode_rekening": "5.1.02.01.01.0024",
+        "masuk": 0,
+        "keluar": 40000
+    },
+    "sabun batangan": {
+        "kode_kegiatan": "06.05.10",
+        "kode_rekening": "5.1.02.03.02.0120",
+        "masuk": 0,
+        "keluar": 10000
+    },
+    "honor komsatun bulan februari": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "honor nurul awaliyah bulan februari": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "bunga bank februari": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5007",
+        "masuk": 926,
+        "keluar": 0
+    },
+    "pajak bunga bank februari": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5008",
+        "masuk": 0,
+        "keluar": 926
+    },
+    "tarik tunai maret": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5000",
+        "masuk": 0,
+        "keluar": 6279000
+    },
+    "pergeseran uang di bank maret": {
+        "kode_kegiatan": "",
+        "kode_rekening": "100602",
+        "masuk": 6279000,
+        "keluar": 0
+    },
+    "minyak gosok": {
+        "kode_kegiatan": "03.05.02",
+        "kode_rekening": "5.1.02.01.01.0037",
+        "masuk": 0,
+        "keluar": 50000
+    },
+    "plastisin": {
+        "kode_kegiatan": "05.08.11",
+        "kode_rekening": "5.1.02.01.01.0012",
+        "masuk": 0,
+        "keluar": 128000
+    },
+    "pewarna cair merah": {
+        "kode_kegiatan": "05.08.11",
+        "kode_rekening": "5.1.02.01.01.0012",
+        "masuk": 0,
+        "keluar": 200000
+    },
+    "pewarna cair hijau": {
+        "kode_kegiatan": "05.08.11",
+        "kode_rekening": "5.1.02.01.01.0012",
+        "masuk": 0,
+        "keluar": 180000
+    },
+    "pewarna cair kuning": {
+        "kode_kegiatan": "05.08.11",
+        "kode_rekening": "5.1.02.01.01.0012",
+        "masuk": 0,
+        "keluar": 180000
+    },
+    "karet gelang": {
+        "kode_kegiatan": "05.08.11",
+        "kode_rekening": "5.1.02.01.01.0012",
+        "masuk": 0,
+        "keluar": 60000
+    },
+    "lem stik": {
+        "kode_kegiatan": "06.05.10",
+        "kode_rekening": "5.1.02.01.01.0024",
+        "masuk": 0,
+        "keluar": 160000
+    },
+    "sabun cuci tangan": {
+        "kode_kegiatan": "06.05.10",
+        "kode_rekening": "5.1.02.03.02.0120",
+        "masuk": 0,
+        "keluar": 104000
+    },
+    "obat pembersih kamar mandi": {
+        "kode_kegiatan": "06.05.10",
+        "kode_rekening": "5.1.02.03.02.0120",
+        "masuk": 0,
+        "keluar": 92000
+    },
+    "honor komsatun bulan maret": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "honor nurul awaliyah bulan maret": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "paku 3,5 cm": {
+        "kode_kegiatan": "05.08.05",
+        "kode_rekening": "5.1.02.01.01.0012",
+        "masuk": 0,
+        "keluar": 21000
+    },
+    "kayu": {
+        "kode_kegiatan": "05.08.05",
+        "kode_rekening": "5.1.02.01.01.0012",
+        "masuk": 0,
+        "keluar": 560000
+    },
+    "cat kayu": {
+        "kode_kegiatan": "05.08.05",
+        "kode_rekening": "5.1.02.01.01.0012",
+        "masuk": 0,
+        "keluar": 110000
+    },
+    "upah tukang": {
+        "kode_kegiatan": "05.08.05",
+        "kode_rekening": "5.1.02.02.01.0016",
+        "masuk": 0,
+        "keluar": 200000
+    },
+    "puzzle": {
+        "kode_kegiatan": "05.08.11",
+        "kode_rekening": "5.1.02.01.01.0012",
+        "masuk": 0,
+        "keluar": 650000
+    },
+    "honor komsatun bulan april": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "honor nurul awaliyah bulan april": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "honor komsatun bulan mei": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "honor nurul awaliyah bulan mei": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "honor komsatun bulan juni": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "honor nurul awaliyah bulan juni": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "bunga bank maret": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5007",
+        "masuk": 407,
+        "keluar": 0
+    },
+    "pajak bunga bank maret": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5008",
+        "masuk": 0,
+        "keluar": 407
+    },
+    "bunga bank april": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5007",
+        "masuk": 407,
+        "keluar": 0
+    },
+    "pajak bunga bank april": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5008",
+        "masuk": 0,
+        "keluar": 407
+    },
+    "bunga bank mei": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5007",
+        "masuk": 407,
+        "keluar": 0
+    },
+    "pajak bunga bank mei": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5008",
+        "masuk": 0,
+        "keluar": 407
+    },
+    "bunga bank juni": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5007",
+        "masuk": 407,
+        "keluar": 0
+    },
+    "pajak bunga bank juni": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5008",
+        "masuk": 0,
+        "keluar": 407
+    },
+    "pajak bunga": {
+        "kode_kegiatan": "",
+        "kode_rekening": "5008",
+        "masuk": 0,
+        "keluar": 407
+    },
+    "tissue 2 play": {
+        "kode_kegiatan": "06.05.10",
+        "kode_rekening": "5.1.02.01.01.0036",
+        "masuk": 0,
+        "keluar": 150000
+    },
+    "komsatun (1560757660300023)": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "nurul awaliyah": {
+        "kode_kegiatan": "07.12.01",
+        "kode_rekening": "5.1.02.02.01.0013",
+        "masuk": 0,
+        "keluar": 300000
+    },
+    "kertas lipat": {
+        "kode_kegiatan": "03.03.22",
+        "kode_rekening": "5.1.02.01.01.0025",
+        "masuk": 0,
+        "keluar": 200000
+    }
+}

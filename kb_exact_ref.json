@@ -1,0 +1,586 @@
+[
+  {
+    "uraian": "Saldo Bank Bulan Desember 2026",
+    "kode_kegiatan": null,
+    "kode_rekening": "6110702",
+    "penerimaan": 0,
+    "pengeluaran": 0,
+    "kategori": "Bank"
+  },
+  {
+    "uraian": "Saldo Tunai Bulan Desember 2026",
+    "kode_kegiatan": null,
+    "kode_rekening": "6110701",
+    "penerimaan": 0,
+    "pengeluaran": 0,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Terima Dana BOSP Tahap 1 2026",
+    "kode_kegiatan": null,
+    "kode_rekening": "4.3.1.01.02.01",
+    "penerimaan": 9000000,
+    "pengeluaran": 0,
+    "kategori": "Bank"
+  },
+  {
+    "uraian": "Bunga Bank",
+    "kode_kegiatan": null,
+    "kode_rekening": "5007",
+    "penerimaan": 407,
+    "pengeluaran": null,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pajak Bunga Bank",
+    "kode_kegiatan": null,
+    "kode_rekening": "5008",
+    "penerimaan": 0,
+    "pengeluaran": 407,
+    "kategori": "Bank"
+  },
+  {
+    "uraian": "Tarik Tunai",
+    "kode_kegiatan": null,
+    "kode_rekening": "5000",
+    "penerimaan": 0,
+    "pengeluaran": 2721000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pergeseran Uang di Bank",
+    "kode_kegiatan": null,
+    "kode_rekening": "100602",
+    "penerimaan": 2721000,
+    "pengeluaran": null,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Kertas HVS",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.01.01.0025",
+    "penerimaan": 0,
+    "pengeluaran": 120000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Tissue-Tissue 2 ply",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.01.01.0036",
+    "penerimaan": 0,
+    "pengeluaran": 150000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Air Mineral Galon",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.01.01.0053",
+    "penerimaan": 0,
+    "pengeluaran": 50000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pembasmi Nyamuk Spray",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.03.02.0120",
+    "penerimaan": 0,
+    "pengeluaran": 59000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pulsa Listrik",
+    "kode_kegiatan": "06.07.01",
+    "kode_rekening": "5.1.02.02.01.0061",
+    "penerimaan": 0,
+    "pengeluaran": 53000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Tagihan Air PDAM",
+    "kode_kegiatan": "06.07.03",
+    "kode_rekening": "5.1.02.02.01.0060",
+    "penerimaan": 0,
+    "pengeluaran": 28000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Langganan Internet/Wifi",
+    "kode_kegiatan": "06.07.05",
+    "kode_rekening": "5.1.02.02.01.0063",
+    "penerimaan": 0,
+    "pengeluaran": 150000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Honor Komsatun Bulan Januari",
+    "kode_kegiatan": "07.12.01",
+    "kode_rekening": "5.1.02.02.01.0013",
+    "penerimaan": 0,
+    "pengeluaran": 300000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Honor Nurul Awaliyah Bulan Januari",
+    "kode_kegiatan": "07.12.01",
+    "kode_rekening": "5.1.02.02.01.0013",
+    "penerimaan": 0,
+    "pengeluaran": 300000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Kerrtas Lipat",
+    "kode_kegiatan": "03.03.22",
+    "kode_rekening": "5.1.02.01.01.0025",
+    "penerimaan": 0,
+    "pengeluaran": 200000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Kabel Roll",
+    "kode_kegiatan": "05.08.04",
+    "kode_rekening": "5.1.02.01.01.0031",
+    "penerimaan": 0,
+    "pengeluaran": 320000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Keset Lantai",
+    "kode_kegiatan": "05.08.04",
+    "kode_rekening": "5.1.02.03.02.0120",
+    "penerimaan": 0,
+    "pengeluaran": 60000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Buku Tulis",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.01.01.0024",
+    "penerimaan": 0,
+    "pengeluaran": 40000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Air Mineral Galon",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.01.01.0053",
+    "penerimaan": 0,
+    "pengeluaran": 50000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Sabun Batangan",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.03.02.0120",
+    "penerimaan": 0,
+    "pengeluaran": 10000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pulsa Listrik",
+    "kode_kegiatan": "06.07.01",
+    "kode_rekening": "5.1.02.02.01.0061",
+    "penerimaan": 0,
+    "pengeluaran": 53000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Tagihan Air PDAM",
+    "kode_kegiatan": "06.07.03",
+    "kode_rekening": "5.1.02.02.01.0060",
+    "penerimaan": 0,
+    "pengeluaran": 28000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Langganan Internet/Wifi",
+    "kode_kegiatan": "06.07.05",
+    "kode_rekening": "5.1.02.02.01.0063",
+    "penerimaan": 0,
+    "pengeluaran": 150000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Honor Komsatun Bulan Februari",
+    "kode_kegiatan": "07.12.01",
+    "kode_rekening": "5.1.02.02.01.0013",
+    "penerimaan": 0,
+    "pengeluaran": 300000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Honor Nurul Awaliyah Bulan Februari",
+    "kode_kegiatan": "07.12.01",
+    "kode_rekening": "5.1.02.02.01.0013",
+    "penerimaan": 0,
+    "pengeluaran": 300000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Bunga Bank",
+    "kode_kegiatan": null,
+    "kode_rekening": "5007",
+    "penerimaan": 926,
+    "pengeluaran": null,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pajak Bunga Bank",
+    "kode_kegiatan": null,
+    "kode_rekening": "5008",
+    "penerimaan": 0,
+    "pengeluaran": 926,
+    "kategori": "bank"
+  },
+  {
+    "uraian": "Tarik Tunai",
+    "kode_kegiatan": null,
+    "kode_rekening": "5000",
+    "penerimaan": 0,
+    "pengeluaran": 6279000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pergeseran Uang di Bank",
+    "kode_kegiatan": null,
+    "kode_rekening": "100602",
+    "penerimaan": 6279000,
+    "pengeluaran": null,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Minyak Gosok",
+    "kode_kegiatan": "03.05.02",
+    "kode_rekening": "5.1.02.01.01.0037",
+    "penerimaan": 0,
+    "pengeluaran": 50000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Plastisin",
+    "kode_kegiatan": "05.08.11",
+    "kode_rekening": "5.1.02.01.01.0012",
+    "penerimaan": 0,
+    "pengeluaran": 128000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pewarna Cair Merah",
+    "kode_kegiatan": "05.08.11",
+    "kode_rekening": "5.1.02.01.01.0012",
+    "penerimaan": 0,
+    "pengeluaran": 200000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pewarna Cair Hijau",
+    "kode_kegiatan": "05.08.11",
+    "kode_rekening": "5.1.02.01.01.0012",
+    "penerimaan": 0,
+    "pengeluaran": 180000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pewarna Cair Kuning",
+    "kode_kegiatan": "05.08.11",
+    "kode_rekening": "5.1.02.01.01.0012",
+    "penerimaan": 0,
+    "pengeluaran": 180000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Karet Gelang",
+    "kode_kegiatan": "05.08.11",
+    "kode_rekening": "5.1.02.01.01.0012",
+    "penerimaan": 0,
+    "pengeluaran": 60000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Lem Stik",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.01.01.0024",
+    "penerimaan": 0,
+    "pengeluaran": 160000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Air Mineral Galon",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.01.01.0053",
+    "penerimaan": 0,
+    "pengeluaran": 50000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pembasmi Nyamuk Spray",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.03.02.0120",
+    "penerimaan": 0,
+    "pengeluaran": 59000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Sabun Cuci Tangan",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.03.02.0120",
+    "penerimaan": 0,
+    "pengeluaran": 104000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Obat Pembersih Kamar Mandi",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.03.02.0120",
+    "penerimaan": 0,
+    "pengeluaran": 92000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pulsa Listrik",
+    "kode_kegiatan": "06.07.01",
+    "kode_rekening": "5.1.02.02.01.0061",
+    "penerimaan": 0,
+    "pengeluaran": 53000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Tagihan Air PDAM",
+    "kode_kegiatan": "06.07.03",
+    "kode_rekening": "5.1.02.02.01.0060",
+    "penerimaan": 0,
+    "pengeluaran": 28000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Langganan Internet/Wifi",
+    "kode_kegiatan": "06.07.05",
+    "kode_rekening": "5.1.02.02.01.0063",
+    "penerimaan": 0,
+    "pengeluaran": 150000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Honor Komsatun Bulan Maret",
+    "kode_kegiatan": "07.12.01",
+    "kode_rekening": "5.1.02.02.01.0013",
+    "penerimaan": 0,
+    "pengeluaran": 300000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Honor Nurul Awaliyah Bulan Maret",
+    "kode_kegiatan": "07.12.01",
+    "kode_rekening": "5.1.02.02.01.0013",
+    "penerimaan": 0,
+    "pengeluaran": 300000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Paku 3,5 cm",
+    "kode_kegiatan": "05.08.05",
+    "kode_rekening": "5.1.02.01.01.0012",
+    "penerimaan": 0,
+    "pengeluaran": 21000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Kayu",
+    "kode_kegiatan": "05.08.05",
+    "kode_rekening": "5.1.02.01.01.0012",
+    "penerimaan": 0,
+    "pengeluaran": 560000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Cat Kayu",
+    "kode_kegiatan": "05.08.05",
+    "kode_rekening": "5.1.02.01.01.0012",
+    "penerimaan": 0,
+    "pengeluaran": 110000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Upah Tukang",
+    "kode_kegiatan": "05.08.05",
+    "kode_rekening": "5.1.02.02.01.0016",
+    "penerimaan": 0,
+    "pengeluaran": 200000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Puzzle",
+    "kode_kegiatan": "05.08.11",
+    "kode_rekening": "5.1.02.01.01.0012",
+    "penerimaan": 0,
+    "pengeluaran": 650000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Air Mineral Galon",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.01.01.0053",
+    "penerimaan": 0,
+    "pengeluaran": 50000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pulsa Listrik",
+    "kode_kegiatan": "06.07.01",
+    "kode_rekening": "5.1.02.02.01.0061",
+    "penerimaan": 0,
+    "pengeluaran": 53000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Tagihan Air PDAM",
+    "kode_kegiatan": "06.07.03",
+    "kode_rekening": "5.1.02.02.01.0060",
+    "penerimaan": 0,
+    "pengeluaran": 28000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Langganan Internet/Wifi",
+    "kode_kegiatan": "06.07.05",
+    "kode_rekening": "5.1.02.02.01.0063",
+    "penerimaan": 0,
+    "pengeluaran": 150000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Honor Komsatun Bulan April",
+    "kode_kegiatan": "07.12.01",
+    "kode_rekening": "5.1.02.02.01.0013",
+    "penerimaan": 0,
+    "pengeluaran": 300000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Honor Nurul Awaliyah Bulan April",
+    "kode_kegiatan": "07.12.01",
+    "kode_rekening": "5.1.02.02.01.0013",
+    "penerimaan": 0,
+    "pengeluaran": 300000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Air Mineral Galon",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.01.01.0053",
+    "penerimaan": 0,
+    "pengeluaran": 50000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pulsa Listrik",
+    "kode_kegiatan": "06.07.01",
+    "kode_rekening": "5.1.02.02.01.0061",
+    "penerimaan": 0,
+    "pengeluaran": 53000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Tagihan Air PDAM",
+    "kode_kegiatan": "06.07.03",
+    "kode_rekening": "5.1.02.02.01.0060",
+    "penerimaan": 0,
+    "pengeluaran": 28000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Langganan Internet/Wifi",
+    "kode_kegiatan": "06.07.05",
+    "kode_rekening": "5.1.02.02.01.0063",
+    "penerimaan": 0,
+    "pengeluaran": 150000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Honor Komsatun Bulan Mei",
+    "kode_kegiatan": "07.12.01",
+    "kode_rekening": "5.1.02.02.01.0013",
+    "penerimaan": 0,
+    "pengeluaran": 300000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Honor Nurul Awaliyah Bulan Mei",
+    "kode_kegiatan": "07.12.01",
+    "kode_rekening": "5.1.02.02.01.0013",
+    "penerimaan": 0,
+    "pengeluaran": 300000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Air Mineral Galon",
+    "kode_kegiatan": "06.05.10",
+    "kode_rekening": "5.1.02.01.01.0053",
+    "penerimaan": 0,
+    "pengeluaran": 50000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Pulsa Listrik",
+    "kode_kegiatan": "06.07.01",
+    "kode_rekening": "5.1.02.02.01.0061",
+    "penerimaan": 0,
+    "pengeluaran": 53000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Langganan Internet/Wifi",
+    "kode_kegiatan": "06.07.05",
+    "kode_rekening": "5.1.02.02.01.0063",
+    "penerimaan": 0,
+    "pengeluaran": 150000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Tagihan Air PDAM",
+    "kode_kegiatan": "06.07.03",
+    "kode_rekening": "5.1.02.02.01.0060",
+    "penerimaan": 0,
+    "pengeluaran": 28000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Honor Komsatun Bulan Juni",
+    "kode_kegiatan": "07.12.01",
+    "kode_rekening": "5.1.02.02.01.0013",
+    "penerimaan": 0,
+    "pengeluaran": 300000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": "Honor Nurul Awaliyah Bulan Juni",
+    "kode_kegiatan": "07.12.01",
+    "kode_rekening": "5.1.02.02.01.0013",
+    "penerimaan": 0,
+    "pengeluaran": 300000,
+    "kategori": "Kas"
+  },
+  {
+    "uraian": null,
+    "kode_kegiatan": "JUMLAH",
+    "kode_rekening": null,
+    "penerimaan": 18001333,
+    "pengeluaran": 18000333,
+    "kategori": null
+  },
+  {
+    "uraian": null,
+    "kode_kegiatan": null,
+    "kode_rekening": 18001333,
+    "penerimaan": null,
+    "pengeluaran": null,
+    "kategori": null
+  },
+  {
+    "uraian": null,
+    "kode_kegiatan": null,
+    "kode_rekening": 18000333,
+    "penerimaan": null,
+    "pengeluaran": null,
+    "kategori": null
+  }
+]

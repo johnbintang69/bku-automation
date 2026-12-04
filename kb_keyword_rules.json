@@ -1,0 +1,299 @@
+[
+ [
+  [
+   "kertas hvs",
+   "kertas a4",
+   "kertas buffalo",
+   "kertas fotokopi",
+   "kertas copy"
+  ],
+  "06.05.10",
+  "5.1.02.01.01.0025"
+ ],
+ [
+  [
+   "kertas lipat",
+   "kertas kado",
+   "kertas kreas",
+   "kertas origami",
+   "kertas warna"
+  ],
+  "03.03.22",
+  "5.1.02.01.01.0025"
+ ],
+ [
+  [
+   "alat tulis",
+   "bolpoin",
+   "pensil",
+   "penghapus",
+   "penggaris",
+   "stapler",
+   "lakban",
+   "lem",
+   "spidol",
+   "marker"
+  ],
+  "06.05.10",
+  "5.1.02.01.01.0024"
+ ],
+ [
+  [
+   "buku tulis",
+   "buku catatan",
+   "buku gambar"
+  ],
+  "06.05.10",
+  "5.1.02.01.01.0024"
+ ],
+ [
+  [
+   "tissue",
+   "tisu",
+   "handuk kertas",
+   "sabun cuci tangan",
+   "sabun cair",
+   "hand sanitizer",
+   "pembasmi nyamuk",
+   "insecticide",
+   "baygon",
+   "obat nyamuk"
+  ],
+  "06.05.10",
+  "5.1.02.03.02.0120"
+ ],
+ [
+  [
+   "sabun batangan",
+   "sabun mandi",
+   "sampo",
+   "pasta gigi",
+   "sikat gigi"
+  ],
+  "03.05.02",
+  "5.1.02.01.01.0037"
+ ],
+ [
+  [
+   "air mineral",
+   "galon air",
+   "aqua",
+   "minum"
+  ],
+  "06.05.10",
+  "5.1.02.01.01.0055"
+ ],
+ [
+  [
+   "pulsa listrik",
+   "token listrik",
+   "pln",
+   "listrik"
+  ],
+  "06.07.01",
+  "5.1.02.02.01.0061"
+ ],
+ [
+  [
+   "pdam",
+   "air pdam",
+   "tagihan air",
+   "pipa air"
+  ],
+  "06.07.03",
+  "5.1.02.02.01.0060"
+ ],
+ [
+  [
+   "internet",
+   "wifi",
+   "indihome",
+   "first media",
+   "langganan internet",
+   "modem"
+  ],
+  "06.07.05",
+  "5.1.02.02.01.0063"
+ ],
+ [
+  [
+   "honor guru",
+   "honor pendidik",
+   "honor tenaga pendidikan",
+   "komsatun",
+   "nurul awaliyah",
+   "honor pembina",
+   "honor kepala sekolah"
+  ],
+  "07.12.01",
+  "5.1.02.02.01.0013"
+ ],
+ [
+  [
+   "tarik tunai",
+   "penarikan tunai",
+   "tarik kas"
+  ],
+  "06.05.10",
+  "5000"
+ ],
+ [
+  [
+   "pergeseran uang",
+   "setor tunai",
+   "setor bank",
+   "transfer bank"
+  ],
+  "06.05.10",
+  "100602"
+ ],
+ [
+  [
+   "saldo bank",
+   "saldo tunai",
+   "saldo awal"
+  ],
+  "",
+  ""
+ ],
+ [
+  [
+   "bunga bank"
+  ],
+  "06.05.10",
+  "5007"
+ ],
+ [
+  [
+   "pajak bunga"
+  ],
+  "06.05.10",
+  "5008"
+ ],
+ [
+  [
+   "admin bank"
+  ],
+  "",
+  "5058"
+ ],
+ [
+  [
+   "map plastik",
+   "map kancing",
+   "map rapat",
+   "map dokumen"
+  ],
+  "05.08.04",
+  "5.1.02.01.01.0012"
+ ],
+ [
+  [
+   "kabel",
+   "kabel roll",
+   "kabel listrik",
+   "instalasi listrik"
+  ],
+  "05.08.04",
+  "5.1.02.01.01.0031"
+ ],
+ [
+  [
+   "keset",
+   "keset lantai",
+   "karpet",
+   "lantai"
+  ],
+  "05.08.04",
+  "5.1.02.03.02.0120"
+ ],
+ [
+  [
+   "plastisin",
+   "playdoh",
+   "pewarna",
+   "crayon",
+   "karet gelang",
+   "bola kecil",
+   "mainan edukatif",
+   "ape",
+   "alat permainan edukatif"
+  ],
+  "05.08.11",
+  "5.1.02.01.01.0012"
+ ],
+ [
+  [
+   "minyak gosok",
+   "minyak tanah",
+   "bensin",
+   "solar",
+   "bahan bakar",
+   "pelumas",
+   "oli"
+  ],
+  "03.05.02",
+  "5.1.02.01.01.0037"
+ ],
+ [
+  [
+   "makanan",
+   "minuman",
+   "snack",
+   "roti",
+   "kue",
+   "nasi",
+   "catering",
+   "rapat makan",
+   "jamuan"
+  ],
+  "06.05.10",
+  "5.1.02.01.01.0052"
+ ],
+ [
+  [
+   "bosp",
+   "bantuan operasional sekolah",
+   "bantuan operasional pendidikan",
+   "dana bosp",
+   "dana bop",
+   "penerimaan bosp",
+   "terima bosp"
+  ],
+  "4.3.1.01.02.01",
+  "4.3.1.01.02.01"
+ ],
+ [
+  [
+   "cetak",
+   "print",
+   "fotokopi",
+   "printing",
+   "mmt"
+  ],
+  "03.03.19",
+  "5.1.02.01.01.0024"
+ ],
+ [
+  [
+   "benda pos",
+   "pos",
+   "stempel",
+   "meterai",
+   "lampiran"
+  ],
+  "06.05.10",
+  "5.1.02.01.01.0027"
+ ],
+ [
+  [
+   "perlengkapan dinas",
+   "seragam",
+   "pakaian dinas",
+   "jas",
+   "kemeja"
+  ],
+  "05.08.04",
+  "5.1.02.01.01.0032"
+ ]
+]
