@@ -2,7 +2,7 @@
 
 Copyright © 2026 **johnbintang69**. All rights reserved.
 
-Pipeline otomatis pengisi **Bookkeeper (BUKU)** dari data **PDF ARKAS** (rekening, transaksi, REALISASI RPD). Semua data murni dari export PDF ARKAS asli — tidak ada salin data referensi manual.
+Pipeline otomatis pengisi **BUKU KAS UMUM SEKOLAH** dari data **PDF ARKAS PER BULAN JANUARI SAMPAI DESEMBER (SETIAP PDF WAJIB DINAMAI SESUAI NAMA BULAN)** (rekening, transaksi, REALISASI RPD). Semua data murni dari export PDF ARKAS asli — tidak ada salin data referensi manual.
 
 ---
 
