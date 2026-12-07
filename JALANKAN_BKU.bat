@@ -57,7 +57,7 @@ if not exist "transaksi_input.xlsx" if not exist "transaksi_input.json" (
 )
 
 echo ------------------------------------------------------------
-"%PYEXE%" bku_automation.py
+"%PYEXE%" bku_automation_v2.py
 set "RC=%ERRORLEVEL%"
 echo ------------------------------------------------------------
 echo.

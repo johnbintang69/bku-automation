@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Output / temp files (BKU)
+_parsed_bku.json
+_raw_pdf_text.json
+backup/
+fix_transaksi_input*.py
+_explore*
+_layout*
+BKU_TK_ABA_02_Otomatis_*.xlsx
+transaksi_tahap1.xlsx
+transaksi_input_backup*.xlsx
+transaksi_input1.xlsx
+
+# Excel: abaikan semua, kecuali template & data input
+*.xlsx
+!sample/**
+!sample_bku_betul/**
+!TEMPLATE_MASTER_BKU.xlsx
+!Kode Belanja 2027.xlsx
+!transaksi_input.xlsx
+!transaksi_tahap2.xlsx
+
+# OS
+.DS_Store
+Thumbs.db

@@ -11,7 +11,7 @@ Pipeline otomatis pengisi **BUKU KAS UMUM SEKOLAH** dari data **PDF ARKAS PER BU
 | File | Peran |
 |---|---|
 | `parse_arkas.py` | Parser PDF ARKAS → `transaksi_tahap1.xlsx` (Jan–Jun) & `transaksi_tahap2.xlsx` (Jul–Des) menggunakan `pdfplumber` + `kb_exact_ref.json` |
-| `bku_automation.py` | Script utama mode **REPLACE**: membaca `transaksi_input.xlsx`, menulis ke sheet **BELANJA**, **REKAP**, **REALISASI RPD** |
+| `bku_automation_v2.py` | Script utama mode **REPLACE**: membaca `transaksi_input.xlsx`, menulis ke sheet **BELANJA**, **REKAP**, **REALISASI RPD** |
 | `JALANKAN_BKU.bat` | Launcher (CMD) |
 | `transaksi_input.xlsx` | Data transaksi input (dihasilkan dari `parse_arkas.py`) |
 | `transaksi_tahap1.xlsx` / `transaksi_tahap2.xlsx` | Hasil parse per tahap |
@@ -57,7 +57,7 @@ Pipeline otomatis pengisi **BUKU KAS UMUM SEKOLAH** dari data **PDF ARKAS PER BU
    ```
    Atau langsung dengan Python:
    ```cmd
-   "C:/Users/Acer/AppData/Local/Programs/Python/Python312/python.exe" bku_automation.py
+   "C:/Users/Acer/AppData/Local/Programs/Python/Python312/python.exe" bku_automation_v2.py
    ```
 5. **Cek hasil** di folder proyek:
    - File: `BUKU_TK_ABA_02_Otomatis_YYYYMMDD_HHMM.xlsx`
@@ -76,7 +76,7 @@ Pipeline otomatis pengisi **BUKU KAS UMUM SEKOLAH** dari data **PDF ARKAS PER BU
 
 ```cmd
 cd /d "E:\BKU_Otomasi_2027"
-python "C:/Users/Acer/AppData/Local/Programs/Python/Python312/python.exe" bku_automation.py
+python "C:/Users/Acer/AppData/Local/Programs/Python/Python312/python.exe" bku_automation_v2.py
 ```
 
 

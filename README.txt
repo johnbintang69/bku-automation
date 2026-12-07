@@ -1,5 +1,4 @@
 PANDUAN OTOMASI BKU TK ABA 02
-
 ================================
 CARA MENJALANKAN (copy-paste di CMD)
 ================================
@@ -23,10 +22,9 @@ Untuk Tahap 2 (Jul-Des):
 ren "E:\BKU_Otomasi_2027\transaksi_tahap2.xlsx" "transaksi_input.xlsx"
 
 --- LANGKAH 4: Jalankan otomasi BKU ---
-"E:\BKU_Otomasi_2027\JALANKAN_BKU.bat"
+"C:/Users/Acer/AppData/Local/Programs/Python/Python312/python.exe" bku_automation_v2.py
 
-Atau langsung dengan Python:
-"C:/Users/Acer/AppData/Local/Programs/Python/Python312/python.exe" bku_automation.py
+Atau langsung klik: JALANKAN_BKU.bat (sudah diupdate untuk v2)
 
 --- LANGKAH 5: Cek hasil ---
 File hasil tersimpan di E:\BKU_Otomasi_2027\
@@ -59,22 +57,31 @@ CATATAN PENTING
   E:\BKU_Otomasi_2027\sample_bku_betul\
 
 ================================
-PERBAIKAN LOGIKA & PIPELINE MURNI (DES 2026)
+ARsitektur TEMPLATE-BASED (DES 2026 - v2)
 ================================
-- Pipeline Murni PDF ARKAS: Tidak ada lagi ketergantungan/salin data manual dari referensi. Seluruh data murni dari hasil parse PDF.
-- INDEX/MATCH Dinamis: Kolom K dan L di sheet BELANJA sekarang menggunakan INDEX/MATCH untuk mencocokkan kode standar/indikator berdasarkan kode kegiatan di Input BKU, sehingga meskipun urutan baris transaksi dari PDF berbeda, baris REALISASI RPD tetap akurat dan total klop 8.999.000.
-- SUMIF Wildcard: Formula di sheet BELANJA otomatis mendukung pencarian sub-rekening via wildcard `*`.
+- Menggunakan "BKU TK ABA 02-tahap 2 2026-2.xlsx" sebagai **master template**.
+- Template sudah memiliki formula utuh di sheet: INDIKATOR, Kode Kegiatan ARKAS,
+  Kode Rekening, Kode Bank-Pajak, BELANJA, REKAP, REALISASI RPD.
+- Script hanya mengisi sheet **Input BKU** dari transaksi_input.xlsx.
+- Seluruh rumus SUMIFS/INDEX/MATCH sudah benar di template → tidak perlu generate rumus.
+- Output REKAP total "Sisa Kegiatan" = 0, REALISASI RPD = 9.001.000 (Tahap 2) setelah Ctrl+Alt+F9.
 
 ================================
 ISI FOLDER PROYEK
 ================================
-bku_automation.py     script utama pengisi BKU
-parse_arkas.py        parser PDF ARKAS -> transaksi_tahap1/2.xlsx
-JALANKAN_BKU.bat      launcher (klik dua kali)
-kb_exact.json         kode untuk uraian yang persis sama
-kb_exact_ref.json     basis referensi data akurat Jan-Jun
-kb_keyword_rules.json kode untuk uraian berbasis kata kunci
-rek_to_kategori.json  mapping kode rekening -> kategori Bank/Kas
-transaksi_input.xlsx  data transaksi yang akan dimasukkan
-sample\               PDF ARKAS per bulan
-sample_bku_betul\     file BKU contoh yang benar (acuan)
+bku_automation_v2.py   script utama (template-based)
+parse_arkas.py         parser PDF ARKAS -> transaksi_tahap1/2.xlsx
+JALANKAN_BKU.bat       launcher (klik dua kali, memanggil v2)
+kb_exact.json          kode untuk uraian yang persis sama
+kb_exact_ref.json      basis referensi data akurat Jan-Jun
+kb_keyword_rules.json  kode untuk uraian berbasis kata kunci
+rek_to_kategori.json   mapping kode rekening -> kategori Bank/Kas
+transaksi_input.xlsx   data transaksi yang akan dimasukkan
+sample\                PDF ARKAS per bulan
+sample_bku_betul\      file BKU contoh yang benar (acuan)
+template\              master template BKU (2026-2.xlsx)
+
+================================
+COPYRIGHT
+================================
+Copyright: johnbintang69
